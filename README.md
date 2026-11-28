@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**viniciusrgguez-dev/viniciusrgguez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou o Vinícius Rodrigues Sousa 👋
 
-Here are some ideas to get you started:
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas** (Cruzeiro do Sul Virtual) em transição para **Desenvolvimento Front-end**.  
+📍 São José dos Campos, SP — Brasil | Focado em oportunidades remotas ou locais (estágio / júnior).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 O que estou a estudar e praticar
+- **Front-end:** HTML5, CSS3, JavaScript
+- **Outras bases da faculdade e lógica:** Java, SQL, C, algoritmos e versionamento com Git/GitHub
+
+## 📂 Projeto em destaque
+- **[ONG Conecta Futuro](https://github.com/viniciusrgguez-dev/ong-conecta-futuro)** — Projeto web em desenvolvimento para prática de estruturação, estilização e organização de código Front-end.
+
+## 📫 Contacto e redes
+- **LinkedIn:** `linkedin.com/in/vinicius-rodrigues2005`
+- **GitHub:** `github.com/viniciusrgguez-dev`
+- **E-mail:** `viniciusrodrigues1sjc@gmail.com`
